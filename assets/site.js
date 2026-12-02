@@ -1,4 +1,4 @@
-/* Chameleon Brands - shared behaviour */
+/* Chameleon Brands: shared behaviour */
 (function () {
   'use strict';
 
@@ -56,7 +56,7 @@
           if (status) { status.textContent = 'Merci! You\u2019re on the list.'; status.style.color = 'var(--c-green)'; }
         })
         .catch(function () {
-          if (status) { status.textContent = 'Something went wrong - email us at hello@chameleon-brands.com'; status.style.color = 'var(--c-red)'; }
+          if (status) { status.textContent = 'Something went wrong. Please email us at hello@chameleon-brands.com'; status.style.color = 'var(--c-red)'; }
         })
         .finally(function () {
           if (btn) { btn.disabled = false; btn.textContent = btn.dataset.label || 'Submit'; }
