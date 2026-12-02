@@ -27,6 +27,11 @@
   .hca-stats .stat-label{ display: block; margin-top: 12px; color: var(--ink-soft); font-size: 16px; line-height: 1.5; max-width: 26ch; }
   @media (max-width: 720px){ .hca-stats{ grid-template-columns: 1fr; gap: 26px; } }
   /* keep the “Let's be awesome” text in frame */
+  .img-band.hca-band{ background:#e40c6c; }
+  .img-band.hca-band img{ position:absolute; right:max(0px, calc((100% - 1200px)/2)); bottom:0; width:auto; height:100%; object-fit:contain; }
+  .hca-zag{ position:absolute; left:max(24px, calc((100% - 1200px)/2 + 72px)); top:50%; transform:translateY(-50%); margin:0;
+    font-family:'Montserrat',sans-serif; font-weight:800; color:#fff; font-size:clamp(22px,4.2vw,58px); line-height:1.08; letter-spacing:-.02em; max-width:9ch; }
+  .hca-zag span{ color:#8dd14a; }
 </style>
 </head>
 <body>
@@ -51,8 +56,9 @@
 </header>
 
 <section class="page-hero">
-  <div class="img-band">
-    <img src="assets/img/hca-hero-1400.webp" srcset="assets/img/hca-hero-800.webp 800w, assets/img/hca-hero-1400.webp 1400w" sizes="100vw" width="1400" height="933" fetchpriority="high" decoding="async" style="object-position: center 68%;" alt="Street-art mural of two faces reading ‘Let's be awesome’, with a person walking past a wall of posters">
+  <div class="img-band hca-band">
+    <img src="assets/img/hca-arrows.webp" alt="A sea of white arrows all pointing one way, with a single green arrow going the other way" width="900" height="1190" fetchpriority="high" decoding="async">
+    <p class="hca-zag">While everyone zigs,<br><span>we zag.</span></p>
   </div>
   <div class="wrap page-hero-head">
     <div class="eyebrow">HCA · The Agencies Agency</div>
