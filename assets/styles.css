@@ -641,3 +641,6 @@ h2.section-label { line-height: 1.3; }
 /* no leading line before section labels and eyebrows */
 .section-label::before,
 .page-hero-head .eyebrow::before { content: none; display: none; }
+/* logo cards: logos stand alone on white */
+.brand-card img { object-fit: contain; background: #fff; }
+.brand-card:hover img { transform: none; }
